@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Routes, Route} //importar componentes necesari
   import Home from "./pages/Home" //importar el componente Home para la pagina de inicio
   import Nav from "./components/Nav" //Importar el componente Nv para la barra de navegacion
   import DragonBall from "./pages/DragonBall" //importar al componente dragonBall para la pagina
+  import RickAndmorty from "./pages/RickAndMorty"
 
 function App() { //definir el componente principal de la aplicacion
 
@@ -15,6 +16,7 @@ function App() { //definir el componente principal de la aplicacion
             <Routes>
               <Route path="/" element={<Home/>} />
               <Route path="/dragon" element={<DragonBall/>} />
+              <Route path="/rickAndMorty" element={<RickAndmorty/>}/>
             </Routes>
         </Router>
     </>
